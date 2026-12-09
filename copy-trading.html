@@ -4,50 +4,76 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b12">
-  <meta name="description" content="Explore Gold Hunters FX copy trading plans through VT Markets.">
+  <meta name="description" content="Gold Hunters FX copy trading plans through VT Markets.">
   <title>Copy Trading | GOLD HUNTERS FX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    body.copy-page { font-family: 'DM Sans', 'Manrope', Inter, sans-serif; letter-spacing: 0; }
+    .copy-page h1, .copy-page h2, .copy-page .plan-rate { font-family: 'Manrope', 'DM Sans', sans-serif; }
+    .copy-page .page { padding-top: 42px; }
+    .copy-page .back { margin: 0 0 34px; }
+    .copy-page h1 { font-size: clamp(30px, 5vw, 43px); letter-spacing: .075em; font-weight: 800; }
+    .copy-page .lead { font-size: 14px; max-width: 650px; margin-bottom: 20px; }
+    .account-prompt { max-width: 690px; margin: 0 auto 10px; text-align: center; padding: 20px 24px; border: 1px solid rgba(91,177,229,.24); border-radius: 12px; background: rgba(10,20,32,.78); }
+    .account-prompt p { margin: 0 0 13px; color: #dce8f2; font-size: 14px; font-weight: 600; }
+    .account-prompt a { color: #55caff; font-weight: 800; text-decoration: none; border-bottom: 1px solid rgba(85,202,255,.55); padding-bottom: 2px; }
+    .ib-caption { max-width: 690px; margin: 22px auto 10px; color: #8799aa; font-size: 11px; line-height: 1.65; text-align: center; letter-spacing: .015em; }
+    .copy-page .plan-card {
+      display: block; text-align: center; margin-top: 12px; padding: 28px 26px;
+      transition: border-color .22s ease, background .22s ease, box-shadow .22s ease, transform .22s ease;
+    }
+    .copy-page .plan-card:hover {
+      border-color: rgba(65,199,255,.82); background: rgba(12, 31, 47, .94);
+      box-shadow: 0 0 32px rgba(0,151,220,.16); transform: translateY(-2px);
+    }
+    .copy-page .plan-content h2 { font-size: 24px; font-weight: 800; letter-spacing: .13em; margin: 0 0 7px; }
+    .copy-page .plan-content p { font-size: 13px; }
+    .copy-page .plan-subtitle { color: #8fcff0 !important; font-size: 11px !important; font-weight: 700; letter-spacing: .13em; margin: 0 0 12px !important; }
+    .copy-page .plan-content .btn { margin-top: 5px; min-width: min(100%, 260px); }
+    .copy-page .plan-note { margin-top: 12px !important; }
+    .copy-page .btn { font-family: 'DM Sans', sans-serif; font-size: 10px; font-weight: 800; }
+    .copy-page .notice { font-size: 10px; }
+    @media (max-width: 560px) {
+      .copy-page .page { padding-top: 24px; }
+      .account-prompt { padding: 18px 15px; }
+    }
+  </style>
 </head>
-<body>
+<body class="copy-page">
   <canvas class="market-bg" id="market-bg" aria-hidden="true"></canvas>
   <div class="ambient" aria-hidden="true"></div>
   <main class="page wrap">
     <a class="back" href="index.html">← BACK TO HOME</a>
-    <img class="page-logo" src="assets/gold-hunters-fx-logo.webp" alt="Gold Hunters FX">
     <p class="eyebrow">GOLD HUNTERS FX</p>
     <h1>COPY TRADING</h1>
-    <p class="lead">Choose the option that best suits you. All copy trading services are provided through <strong>VT Markets</strong>.</p>
+    <p class="lead">Choose the option that best suits you. Our copy trading services are provided through <strong>VT Markets</strong>.</p>
 
-    <section class="plan-card">
-      <div class="plan-index">01</div>
-      <div class="plan-content">
-        <p class="plan-kicker">GET STARTED</p>
-        <h2>Join VT Markets through our link</h2>
-        <p>Register with VT Markets using our partner link to access exclusive offers available to our copy trading community.</p>
-        <a class="btn secondary" href="https://vtm.pro/la5-com/global/GoldHuntersFx" target="_blank" rel="noopener noreferrer">JOIN VT MARKETS <span>↗</span></a>
-      </div>
+    <section class="account-prompt">
+      <p>You're not registered with VT Markets?</p>
+      <a href="https://vtm.pro/la5-com/global/GoldHuntersFx" target="_blank" rel="noopener noreferrer">Create an account now ↗</a>
     </section>
 
+    <p class="ib-caption">We offer a special plan for IB members. Your private access link is below.</p>
+
     <section class="plan-card">
-      <div class="plan-index">02</div>
       <div class="plan-content">
-        <p class="plan-kicker">STANDARD PLAN</p>
-        <div class="plan-rate">25<span>%</span></div>
-        <h2>Profit sharing</h2>
+        <h2 class="plan-title">STANDARD</h2>
+        <p class="plan-subtitle">25% PROFIT SHARING</p>
         <p>Minimum investment: <strong>$50</strong>.</p>
-        <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU3ZYIAA===" target="_blank" rel="noopener noreferrer">CHOOSE STANDARD PLAN <span>↗</span></a>
+        <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU3ZYIAA===" target="_blank" rel="noopener noreferrer">STANDARD PUBLIC LINK <span>↗</span></a>
         <p class="plan-note">Standard plan profit-sharing fees are deducted daily.</p>
       </div>
     </section>
 
     <section class="plan-card featured">
-      <div class="plan-index">03</div>
       <div class="plan-content">
-        <p class="plan-kicker">LIMITED IB OFFER · FIRST 10 CLIENTS</p>
-        <div class="plan-rate">10<span>%</span></div>
-        <h2>IB Special</h2>
-        <p>Special profit-sharing rate for the first 10 clients who join through our IB link.</p>
-        <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU5RYIAA===" target="_blank" rel="noopener noreferrer">CLAIM IB SPECIAL <span>↗</span></a>
+        <h2 class="plan-title">IB SPECIAL</h2>
+        <p class="plan-subtitle">10% PROFIT SHARING · FIRST 10 CLIENTS</p>
+        <p>Exclusive profit-sharing rate for the first 10 clients who join through our IB link.</p>
+        <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU5RYIAA===" target="_blank" rel="noopener noreferrer">IB SPECIAL PRIVATE LINK <span>↗</span></a>
         <p class="plan-note">IB members’ profit-sharing fees are deducted weekly rather than daily.</p>
       </div>
     </section>
