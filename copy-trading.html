@@ -4,42 +4,57 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b12">
-  <meta name="description" content="Gold Hunters FX copy trading through VT Markets.">
+  <meta name="description" content="Explore Gold Hunters FX copy trading plans through VT Markets.">
   <title>Copy Trading | GOLD HUNTERS FX</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <canvas class="market-bg" id="market-bg" aria-hidden="true"></canvas>
+  <div class="ambient" aria-hidden="true"></div>
   <main class="page wrap">
     <a class="back" href="index.html">← BACK TO HOME</a>
-    <img class="page-logo" src="assets/gold-hunters-fx-logo.webp" alt="Gold Hunters FX logo">
+    <img class="page-logo" src="assets/gold-hunters-fx-logo.webp" alt="Gold Hunters FX">
     <p class="eyebrow">GOLD HUNTERS FX</p>
     <h1>COPY TRADING</h1>
-    <p class="lead">Our copy trading services are provided through <span class="highlight">VT Markets</span>.</p>
+    <p class="lead">Choose the option that best suits you. All copy trading services are provided through <strong>VT Markets</strong>.</p>
 
-    <section class="panel">
-      <h2>ALREADY HAVE A VT MARKETS ACCOUNT?</h2>
-      <p>Open the Copy Trading section and search for <span class="highlight">“Gold Hunters Fx”</span> to find us.</p>
+    <section class="plan-card">
+      <div class="plan-index">01</div>
+      <div class="plan-content">
+        <p class="plan-kicker">GET STARTED</p>
+        <h2>Join VT Markets through our link</h2>
+        <p>Register with VT Markets using our partner link to access exclusive offers available to our copy trading community.</p>
+        <a class="btn secondary" href="https://vtm.pro/la5-com/global/GoldHuntersFx" target="_blank" rel="noopener noreferrer">JOIN VT MARKETS <span>↗</span></a>
+      </div>
     </section>
 
-    <section class="panel">
-      <div class="rate">25%</div>
-      <div class="rate-label">PROFIT SHARING</div>
-      <p class="subnote">Minimum investment: <span class="highlight">€50</span></p>
-      <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU3ZYIAA===" target="_blank" rel="noopener noreferrer">JOIN COPY TRADING</a>
-      <p class="small">Standard members’ profit-sharing fees are deducted daily.</p>
+    <section class="plan-card">
+      <div class="plan-index">02</div>
+      <div class="plan-content">
+        <p class="plan-kicker">STANDARD PLAN</p>
+        <div class="plan-rate">25<span>%</span></div>
+        <h2>Profit sharing</h2>
+        <p>Minimum investment: <strong>$50</strong>.</p>
+        <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU3ZYIAA===" target="_blank" rel="noopener noreferrer">CHOOSE STANDARD PLAN <span>↗</span></a>
+        <p class="plan-note">Standard plan profit-sharing fees are deducted daily.</p>
+      </div>
     </section>
 
-    <section class="panel offer">
-      <h2>IB MEMBERS — SPECIAL OFFER</h2>
-      <div class="rate">10%</div>
-      <div class="rate-label">PROFIT SHARING</div>
-      <p class="subnote">For the <span class="highlight">first 10 members</span> who join through our IB link.</p>
-      <a class="btn secondary" href="https://vtm.pro/la5-com/global/GoldHuntersFx" target="_blank" rel="noopener noreferrer">JOIN THROUGH IB LINK</a>
-      <p class="small">IB members’ profit-sharing fees are deducted weekly instead of daily.</p>
+    <section class="plan-card featured">
+      <div class="plan-index">03</div>
+      <div class="plan-content">
+        <p class="plan-kicker">LIMITED IB OFFER · FIRST 10 CLIENTS</p>
+        <div class="plan-rate">10<span>%</span></div>
+        <h2>IB Special</h2>
+        <p>Special profit-sharing rate for the first 10 clients who join through our IB link.</p>
+        <a class="btn" href="https://vtmarketsapp.onelink.me/CD7D?af_xp=custom&amp;pid=CopyTrading_Offer&amp;af_web_dp=https%3A%2F%2Fmyaccount.vtmarkets.com%2FcopyTrading%2Fdiscover%2FdiscoverDetail&amp;deep_link_value=DT5CAAU5RYIAA===" target="_blank" rel="noopener noreferrer">CLAIM IB SPECIAL <span>↗</span></a>
+        <p class="plan-note">IB members’ profit-sharing fees are deducted weekly rather than daily.</p>
+      </div>
     </section>
 
     <p class="notice">Trading involves risk. The value of investments can go down as well as up. Past performance is not a guarantee of future results. Please assess whether copy trading is suitable for your circumstances before investing.</p>
     <footer class="footer">© 2026 GOLD HUNTERS FX</footer>
   </main>
+  <script src="market-bg.js"></script>
 </body>
 </html>
